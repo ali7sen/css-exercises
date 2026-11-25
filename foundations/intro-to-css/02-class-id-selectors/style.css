@@ -8,12 +8,12 @@
     font-size: 24px;
 }
 
-.second{
+#second{
     color: #00f;
     font-size: 36px;
 }
 
-.fourth{
+#fourth{
     background-color: hsl(120, 95%, 70%);
     font-size: 24px;
     font-weight: bold;
