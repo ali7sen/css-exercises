@@ -8,35 +8,42 @@ body {
   font-weight: 800;
 }
 
-.small-para {
-  font-size: 14px;
-  font-weight: 800;
-}
-
 .para {
   font-size: 22px;
 }
 
-.confirm {
+.small-para {
+  font-size: 14px;
+  font-weight: 800;
+}
+/* first problem: the class selectors for the second p element tie in specificity,
+so the last one takes over. Proposed solution: flip the order of the second and the third */
+
+#confirm-button {
   background: green;
   color: white;
   font-weight: bold;
 } 
-
+/* Same issue occurs in the buttons. The only preserved element here for the confirm button
+is the bold text since it is non-conflicting.
+Proposed fix: use the id selector for the confirm button instead of its class. */
 .button {
   background-color: rgb(255, 255, 255);
   color: rgb(0, 0, 0);
   font-size: 20px;
 }
 
-.child {
-  color: rgb(0, 0, 0);
-  font-weight: 800;
-  font-size: 14px;
-}
+/* Same conflict here as well, flip their order and chain div to child as well*/
 
 div.text {
   color: rgb(0, 0, 0);
   font-size: 22px;
   font-weight: 100;
 }
+
+div.child {
+  color: rgb(0, 0, 0);
+  font-weight: 800;
+  font-size: 14px;
+}
+
